@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYM SHOP - Gym Equipment</title>
+    <link rel="stylesheet" href="finalproject.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">GYM<span>SHOP</span></div>
+        <div class="cart-badge-container">
+            🛒 <span id="cart-count">0</span> Items
+        </div>
+    </header>
+
+    <main class="main-container">
+        <section class="products-section">
+            <h2>Available Equipment</h2>
+            <div id="product-grid" class="product-grid">
+                </div>
+        </section>
+
+        <aside class="cart-container">
+            <h2>Shopping Cart</h2>
+            <div id="cart-items-list">
+                </div>
+            
+            <div id="empty-cart-msg">Your cart is empty. Start training! 🏋️‍♂️</div>
+
+            <div id="cart-summary" class="hidden">
+                <div class="total-section">
+                    <p>Total Items: <span id="total-qty">0</span></p>
+                    <h3>Total: <span id="cart-total">₱0.00</span></h3>
+                </div>
+                <div class="cart-buttons">
+                    <button id="clear-btn" onclick="clearCart()">Clear Cart</button>
+                    <button id="checkout-btn" onclick="checkout()">Checkout</button>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="finalproject.js"></script>
+</body>
+</html>
